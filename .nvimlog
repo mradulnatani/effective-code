@@ -1,0 +1,6 @@
+ERR 2026-11-30T19:17:31.591 ?.26       vim_mktempdir:5206: tempdir root has invalid permissions (40777): /tmp/nvim.mradul
+ERR 2026-11-30T19:32:53.204 ?.28       vim_mktempdir:5206: tempdir root has invalid permissions (40777): /tmp/nvim.mradul
+ERR 2026-11-30T19:38:30.349 ?.31       vim_mktempdir:5206: tempdir root has invalid permissions (40777): /tmp/nvim.mradul
+ERR 2026-11-30T19:43:00.358 ?.30       vim_mktempdir:5206: tempdir root has invalid permissions (40777): /tmp/nvim.mradul
+ERR 2026-11-30T19:47:42.828 ?.28       vim_mktempdir:5206: tempdir root has invalid permissions (40777): /tmp/nvim.mradul
+ERR 2026-11-30T20:20:19.009 ?.31       vim_mktempdir:5206: tempdir root has invalid permissions (40777): /tmp/nvim.mradul

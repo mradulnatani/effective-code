@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "effective-code"
+version = "0.1.0"
+description = "Interactive 3D DSA visualizer & LeetCode CLI integrated with Vim and Neovim"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "requests>=2.28.0",
+    "rich>=13.0.0",
+    "click>=8.1.0",
+    "beautifulsoup4>=4.11.0",
+    "cryptography>=41.0.0",
+    "SecretStorage>=3.3.0",
+]
+
+[project.scripts]
+effective-code = "effective_code.cli:main"
+ecode = "effective_code.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
